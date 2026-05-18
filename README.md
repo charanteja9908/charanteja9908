@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi , I'm Charan Teja
 
-<!--
-**charanteja9908/charanteja9908** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE Student  
+Passionate about Software Development, DSA, and AI Automation  
+Building projects using Python, Java, JavaScript, and n8n  
+Interested in AI-powered applications and workflow automation  
 
-Here are some ideas to get you started:
+## Tech Stack
+- Languages: C, C++, Python, Java
+- Web: HTML, CSS, JavaScript
+- Database: SQL, Relational Databases
+- Tools: n8n, APIs, Webhooks, Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- EduBot – AI Tutor using RAG and Vector Databases
+- Online Welfare Certificate Generator
+- ATM Cash Withdraw Simulation
+- Email Spam Detection Automation
+- AI Telegram Chatbot using n8n
+
+## Currently Learning
+- Advanced DSA
+- Backend Development
+- AI Automation Systems
+- System Design Basics
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/charanteja99
+- Email: charantejaeramalla@gamil.com
